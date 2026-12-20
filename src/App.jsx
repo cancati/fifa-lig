@@ -5,7 +5,7 @@ import {
   newTournament, buildFixture, result, standings, teamPool, drawMatch, leaguesOf,
 } from './logic.js';
 
-const KEY = 'fifa-lig:tournaments:v1';
+const KEY = 'league-creator:tournaments:v1';
 
 function load() {
   try {
@@ -62,9 +62,9 @@ export default function App() {
   return (
     <div className="wrap">
       <header>
-        <h1>FIFA Lig</h1>
+        <h1>League Creator</h1>
         <p className="sub">
-          {t ? t.name : 'Arkadaşlarla turnuva · yıldız farkı bonuslu puan sistemi'}
+          {t ? t.name : 'Arkadaşlarınla lig kur · yıldız farkı bonuslu puan sistemi'}
         </p>
       </header>
 
